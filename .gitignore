@@ -1,0 +1,25 @@
+# Nextflow work and execution artifacts
+.nextflow/
+.nextflow.log*
+work/
+
+# Execution reports and timelines
+*.html
+*.txt
+*.trace
+
+# Sequencing data and intermediate files
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.idx
+
+# System and editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+!SHA256SUMS.txt

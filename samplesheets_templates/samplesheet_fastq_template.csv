@@ -1,0 +1,5 @@
+sample_id,cohort,condition,strandedness,fastq_1,fastq_2
+SAMPLE_01,Cohort_A,Case,RF,./data/trimmed/SAMPLE_01_R1.fq.gz,./data/trimmed/SAMPLE_01_R2.fq.gz
+SAMPLE_02,Cohort_A,Control,RF,./data/trimmed/SAMPLE_02_R1.fq.gz,./data/trimmed/SAMPLE_02_R2.fq.gz
+SAMPLE_03,Cohort_B,Case,unstranded,./data/trimmed/SAMPLE_03_R1.fq.gz,./data/trimmed/SAMPLE_03_R2.fq.gz
+SAMPLE_04,Cohort_B,Control,unstranded,./data/trimmed/SAMPLE_04_R1.fq.gz,./data/trimmed/SAMPLE_04_R2.fq.gz

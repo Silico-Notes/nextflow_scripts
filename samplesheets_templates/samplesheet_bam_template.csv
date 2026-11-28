@@ -1,0 +1,5 @@
+sample_id,cohort,condition,strandedness,bam,bai
+SAMPLE_01,Cohort_A,Case,RF,./results/alignment/SAMPLE_01.sorted.bam,./results/alignment/SAMPLE_01.sorted.bam.bai
+SAMPLE_02,Cohort_A,Control,RF,./results/alignment/SAMPLE_02.sorted.bam,./results/alignment/SAMPLE_02.sorted.bam.bai
+SAMPLE_03,Cohort_B,Case,unstranded,./results/alignment/SAMPLE_03.sorted.bam,./results/alignment/SAMPLE_03.sorted.bam.bai
+SAMPLE_04,Cohort_B,Control,unstranded,./results/alignment/SAMPLE_04.sorted.bam,./results/alignment/SAMPLE_04.sorted.bam.bai
